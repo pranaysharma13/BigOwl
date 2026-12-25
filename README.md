@@ -6,7 +6,7 @@
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Content: CC BY-NC 4.0](https://img.shields.io/badge/content-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE-CONTENT)
 
-**Live site → [bigowl.vercel.app](https://bigowl.vercel.app)**
+**Live site → [bigowl.sharmapranay.com](https://bigowl.sharmapranay.com)**
 
 ![BigOwl home page](docs/screenshots/home.png)
 
