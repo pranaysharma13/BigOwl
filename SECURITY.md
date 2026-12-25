@@ -18,7 +18,7 @@ Examples of what's worth reporting:
 
 ## Scope
 
-- The site at https://bigowl.vercel.app and the code in this repository.
+- The site at https://bigowl.sharmapranay.com and the code in this repository.
 - The database rules in `supabase/migrations/`.
 
 Problems in Supabase, Vercel or GitHub themselves should go to those companies.
